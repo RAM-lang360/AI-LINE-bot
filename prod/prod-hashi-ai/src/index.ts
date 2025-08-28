@@ -23,7 +23,7 @@ async function handleEvent(event: line.WebhookEvent) {
     messages: [
       {
         type: "text",
-        text: `え、「${event.message.text}」って言った？`, //聞き返すBOT
+        text: `え、「${event.message.text}」って言った？つまんな`, //聞き返すBOT
       },
     ],
   });
