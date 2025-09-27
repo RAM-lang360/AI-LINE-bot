@@ -11,7 +11,7 @@ const lineConfig = {
 
 const client = new line.messagingApi.MessagingApiClient({
   channelAccessToken:
-    "kFCjt+QW+aTSEv6pkTwqeXVbDgb3x3dmELM04eeL+/IkJTCCsQ+eotoddZ9vXA2k0MkrXMJyULznDKqsjlBB33yMQCAHypkQgUFx7j252sGoiQIFYRM55f959cqv2TOUTnfrLLGgfxDa9m8CVuq3sAdB04t89/1O/w1cDnyilFU=",
+    "",
 });
 
 async function handleEvent(event: line.WebhookEvent) {
